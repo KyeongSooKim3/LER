@@ -1,17 +1,6 @@
 # LER
 # AFM-Based Line-Edge Roughness (LER) Metrology Framework
 
-Code and figure-generation scripts accompanying the manuscript:
-
-> **A Robust and Standardized Framework for Quantitative AFM-Based Line-Edge Roughness Metrology of Lithographic Line/Space Patterns**
->
-> Minsang Kim`<sup>`†`</sup>`, Kyeongsoo Kim`<sup>`†`</sup>`, Seung Jae Hong, Doyeon Noh, YongDeok Cho, Joona Bang, and Seungwoo Lee`<sup>`*`</sup>`
->
-> Korea University, Seoul, Republic of Korea
-> `<sup>`†`</sup>`These authors contributed equally. `<sup>`*`</sup>`Corresponding author: seungwoo@korea.ac.kr
-
----
-
 ## Overview
 
 Line-edge roughness (LER) is a dominant contributor to critical-dimension (CD)
